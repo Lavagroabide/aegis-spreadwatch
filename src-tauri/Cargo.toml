@@ -1,6 +1,6 @@
 [package]
 name = "aegis-spreadwatch"
-version = "2.3"
+version = "2.4"
 description = "Aegis CS2 cross-market terminal"
 authors = ["Lavagroabide"]
 edition = "2021"
